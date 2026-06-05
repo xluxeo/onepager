@@ -1,0 +1,57 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$highlight-color: TOKENS.$GLOBAL-COLOR-BASE !default;
+$highlight-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$highlight-color-primary:  TOKENS.$GLOBAL-COLOR-QUATERNARY !default;
+$highlight-spacing: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$highlight-spacing-m: TOKENS.$GLOBAL-SPACING-S-M !default;
+$highlight-font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-M !default;
+$highlight-font-size-l: TOKENS.$GLOBAL-FONT-SIZE-L !default;
+$highlight-z-index: TOKENS.$GLOBAL-Z-INDEX-HIGHLIGHT !default;
+
+$highlight-inline-size: 100vw !default;
+$highlight-block-size: 100vh !default;
+$highlight-border-radius: 20px !default;
+
+.c-highlight__wrapper{
+	position: relative;
+	block-size: $highlight-block-size;
+}
+
+.c-highlight__image {
+	position: absolute;
+	inline-size: $highlight-inline-size;
+	block-size: $highlight-block-size;
+	object-fit: cover;
+}
+
+.c-highlight__card{
+	position: absolute;
+	inset-block-start: 100px;
+	inset-inline-start: 5px;
+	z-index: $highlight-z-index;
+	margin: $highlight-spacing;
+	padding: $highlight-spacing;
+	background-color: $highlight-color;
+	font-weight: $highlight-font-weight;
+	text-wrap: wrap;
+
+	@include mq($from: desktop) {
+		inline-size: 40%;
+	}
+}
+
+.c-highlight__card--overlay {
+	display: grid;
+	background: none;
+	color: $highlight-color;
+}
+
+.c-highlight__card-title {
+	font-size: $highlight-font-size-l;
+}
+
+.c-highlight__card-list {
+	padding-inline: inherit;
+}

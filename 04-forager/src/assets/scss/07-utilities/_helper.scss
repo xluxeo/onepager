@@ -1,0 +1,5 @@
+@use "../01-tokens" as TOKENS;
+
+.u-mb-end-r {
+	margin-block-end: TOKENS.$GLOBAL-SPACING-DEFAULT !important;
+}

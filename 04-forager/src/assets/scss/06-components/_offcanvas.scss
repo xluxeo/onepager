@@ -1,0 +1,109 @@
+                     @use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$off-canvas-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$off-canvas-color-primary: TOKENS.$GLOBAL-COLOR-PRIMARY !default;
+$off-canvas-color-base: TOKENS.$GLOBAL-COLOR-BASE !default;
+$off-canvas-color-accent: TOKENS.$GLOBAL-COLOR-ACCENT !default;
+$off-canvas-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$off-canvas-spacing-s: TOKENS.$GLOBAL-SPACING-S !default;
+$off-canvas-spacing-m: TOKENS.$GLOBAL-SPACING-S-M !default;
+$off-canvas-icon-size: TOKENS.$GLOBAL-FONT-SIZE-ICON-M !default;
+$off-canvas-font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-M !default;
+
+$off-canvas-inline-size: 100vw !default;
+$off-canvas-block-size: 100vh !default;
+$off-canvas-gap: 16px !default;
+$off-canvas-image-inline-size: 70px !default;
+$off-canvas-image-block-size: 70px !default;
+$off-canvas-font-size: 16px !default;
+
+
+.c-off-canvas {
+	position: fixed;
+	inset-block-start: 0;
+	inset-inline-start: -100%;
+	inline-size: $off-canvas-inline-size;
+	block-size: $off-canvas-block-size;
+	background-color: $off-canvas-color-base;
+	overflow-y: auto;
+
+	@include mq($from: desktop) {
+		display: none;
+	}
+}
+
+#menu-toggle:checked ~ .c-off-canvas {
+	inset-inline-start: 0;
+}
+
+.c-off-canvas__button {
+	margin-block: $off-canvas-spacing-s;
+	margin-inline: $off-canvas-spacing-default;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+.c-off-canvas__icon {
+	font-size: $off-canvas-icon-size;
+	color: $off-canvas-color-accent;
+}
+
+.c-off-canvas__wrapper {
+	margin-inline: $off-canvas-spacing-default;
+}
+
+.c-off-canvas__cards {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(140px, 1fr));
+	gap: $off-canvas-gap;
+	margin: 0;
+	padding: 0;
+}
+
+.c-off-canvas__card {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	min-block-size: auto;
+	padding: $off-canvas-spacing-s;
+	background-color: $off-canvas-color-primary;
+}
+
+.c-off-canvas__card--explore {
+	display: flex;
+	border: 1px solid $off-canvas-color-default;
+	background: none;
+	padding-inline: 38px;
+}
+
+.c-off-canvas__card-title {
+	font-size: $off-canvas-font-size;
+	font-weight: $off-canvas-font-weight;
+}
+
+.c-off-canvas__card-image {
+	inline-size: $off-canvas-image-inline-size;
+	block-size: $off-canvas-image-block-size;
+	object-fit: contain;
+}
+
+.c-off-canvas__list {
+	display: grid;
+	gap: $off-canvas-gap;
+	border-top: 1px solid $off-canvas-color-default;
+	padding: $off-canvas-spacing-default;
+	list-style-type: none;
+}
+
+.c-off-canvas__link {
+	text-decoration: none;
+	color: $off-canvas-color-default;
+}
+
+.c-off-canvas__item {
+	border-bottom: 1px solid $off-canvas-color-accent;
+	padding-block: $off-canvas-spacing-s;
+}
+

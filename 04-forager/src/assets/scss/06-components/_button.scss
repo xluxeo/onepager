@@ -1,0 +1,68 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$button-color-base: TOKENS.$GLOBAL-COLOR-BASE !default;
+$button-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$button-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$button-spacing-sm: TOKENS.$GLOBAL-SPACING-S-M !default;
+$button-font-size-xs: TOKENS.$GLOBAL-FONT-SIZE-XS !default;
+$button-font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-B !default;
+
+
+$button-border-radius: 50px !default;
+$button-max-inline-size: 500px !default;
+$button-block-size: 46px !default;
+$button-font-size: clamp(20px, 2.5vw, 24px) !default;
+$button-padding-default: 6px 12px !default;
+$button-padding: 10px 27px !default;
+
+.c-button{
+	border: 1px solid $button-color-default;
+	border-radius: $button-border-radius;
+	inline-size: 100%;
+	max-inline-size: $button-max-inline-size;
+	max-block-size: 80px;
+	padding: $button-spacing-sm;
+	background-color: $button-color-base;
+	font-size: $button-font-size;
+	font-weight: $button-font-weight;
+
+	@include mq($from: desktop) {
+		inline-size: 50%;
+	}
+}
+
+.c-button--primary {
+	inline-size: fit-content;
+	block-size: $button-block-size;
+	min-block-size: $button-block-size;
+	padding: $button-padding-default;
+	background: none;
+	font-size: $button-font-size-xs;
+
+	@include mq($from: desktop) {
+		padding: $button-padding;
+	}
+}
+
+.c-button--secondary {
+	display: none;
+	inline-size: 100%;
+	background: none;
+
+	@include mq($from: desktop) {
+		display: block;
+	}
+}
+
+.c-button--tertiary {
+	background-color: $button-color-default;
+	color: $button-color-base;
+}
+
+.c-button--quaternary {
+
+	@include mq($from: desktop) {
+		inline-size: 100%;
+	}
+}

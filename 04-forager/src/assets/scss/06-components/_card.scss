@@ -1,0 +1,31 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$card-spacing-m: TOKENS.$GLOBAL-SPACING-S-M !default;
+$card-spacing-l: TOKENS.$GLOBAL-SPACING-M-L !default;
+
+$card-border-radius: 25px !default;
+$card-inline-size: 100vw !default;
+
+.c-card {
+	margin-block: $card-spacing-m;
+	inline-size: $card-inline-size;
+
+	@include mq($from: desktop) {
+		display: flex;
+		align-items: center;
+	}
+}
+
+.c-card__content {
+	padding: $card-spacing-l;
+}
+
+.c-card__image {
+	inline-size: 100%;
+
+	@include mq($from: desktop) {
+		inline-size: 50%;
+	}
+}
+

@@ -1,0 +1,66 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$text-block-color: TOKENS.$GLOBAL-COLOR-TERTIARY !default;
+$text-block-spacing: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$text-block-spacing-s: TOKENS.$GLOBAL-SPACING-S !default;
+$text-block-font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-B !default;
+
+$text-block-block-size: 50vh !default;
+$text-block-inline-size: 100% !default;
+$text-block-gap: 12px !default;
+
+.c-text-block {
+	padding: $text-block-spacing;
+}
+
+.c-text-block__card {
+	inline-size: inherit;
+	block-size: $text-block-block-size;
+	padding: $text-block-spacing-s;
+	background-color: $text-block-color;
+}
+
+.c-text-block__card-title {
+	font-weight: $text-block-font-weight;
+}
+
+.c-text-block__card-content {
+	inline-size: $text-block-inline-size;
+
+	@include mq($from: desktop) {
+		inline-size: 80%;
+	}
+}
+
+.c-text-block__wrapper {
+
+	@include mq($from: desktop) {
+		display: flex;
+		gap: $text-block-gap;
+		justify-content: space-between;
+		margin-block-start: $text-block-spacing;
+	}
+}
+
+.c-text-block__content {
+	inline-size: $text-block-inline-size;
+
+	@include mq($from: desktop) {
+		inline-size: 50%;
+	}
+}
+
+.c-text-block__feature-list {
+	display: flex;
+	padding-inline-end: $text-block-spacing-s;
+	background-color: $text-block-color;
+
+	@include mq($from: desktop) {
+		inline-size: 50%;
+	}
+}
+
+.c-text-block__list {
+	 inline-size: $text-block-inline-size;
+}

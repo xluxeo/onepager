@@ -1,0 +1,60 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$product-list-background: TOKENS.$GLOBAL-COLOR-PRIMARY !default;
+$product-list-color-base: TOKENS.$GLOBAL-COLOR-BASE !default;
+$product-list-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$product-list-spacing-s: TOKENS.$GLOBAL-SPACING-S !default;
+$product-list-spacing-m: TOKENS.$GLOBAL-SPACING-M-L !default;
+$product-list-spacing-xl: TOKENS.$GLOBAL-SPACING-XL !default;
+
+$product-list-block-size: 50vh !default;
+$product-list-block-size-s: 40vh !default;
+$product-list-inline-size: 50vw !default;
+$product-list-gap: 24px !default;
+
+.c-product-list {
+	padding: $product-list-spacing-default;
+}
+
+.c-product-list__wrapper {
+	display: flex;
+	flex-direction: column;
+	inline-size: 100%;
+	overflow-x: auto;
+
+	@include mq($from: desktop) {
+		display: flex;
+		flex-direction: row;
+		gap: $product-list-gap;
+	}
+}
+
+.c-product-list__card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-block: $product-list-spacing-m;
+	inline-size: inherit;
+	block-size: 80%;
+	padding: $product-list-spacing-s;
+	background-color: $product-list-background;
+	text-decoration: none;
+	text-align: center;
+	color: inherit;
+	transition: all 0.3s ease;
+
+	&:hover {
+		background-color: $product-list-color-base;
+	}
+
+	@include mq($from: desktop) {
+		inline-size: fit-content;
+	}
+}
+
+.c-product-list__card-image {
+	inline-size: $product-list-inline-size;
+	block-size: $product-list-block-size-s;
+	object-fit: contain;
+}

@@ -1,0 +1,120 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$navbar-color-accent: TOKENS.$GLOBAL-COLOR-ACCENT !default;
+$navbar-color-base: TOKENS.$GLOBAL-COLOR-BASE !default;
+$navbar-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$navbar-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$navbar-spacing-s: TOKENS.$GLOBAL-SPACING-S !default;
+$navbar-spacing-l: TOKENS.$GLOBAL-SPACING-L !default;
+$navbar-font-size-xs: TOKENS.$GLOBAL-FONT-SIZE-XS !default;
+$navbar-font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-B!default;
+$navbar-icon-size: TOKENS.$GLOBAL-FONT-SIZE-ICON-S !default;
+$navbar-z-index: TOKENS.$GLOBAL-Z-INDEX-NAVBAR !default;
+
+$navbar-gap: 18px !default;
+$navbar-border-radius: 50px !default;
+$navbar-border-radius-s: 25px !default;
+
+.c-navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	inline-size: 100vw;
+	padding-inline: $navbar-spacing-default;
+}
+
+.c-navbar__logo-image {
+	block-size: 60px;
+	inline-size: 170px;
+}
+
+#menu-toggle {
+	display: none;
+}
+
+.c-navbar__menu-icon {
+	border: none;
+	background: none;
+	font-size: $navbar-icon-size;
+	cursor: pointer;
+
+	@include mq($from: desktop) {
+		display: none;
+	}
+}
+
+.c-navbar__menu {
+	display: none;
+	font-size: $navbar-font-size-xs;
+	inline-size: 50%;
+
+	@include mq($from: desktop) {
+		display: flex;
+		justify-content: flex-end;
+	}
+}
+
+.c-navbar__menu-list {
+	display: flex;
+	gap: $navbar-gap;
+	padding: 0;
+	list-style-type: none;
+	font-weight: $navbar-font-weight;
+}
+
+.c-navbar__menu-item {
+	padding: 20px 10px;
+}
+
+.c-navbar__menu-link {
+	padding-block: $navbar-spacing-l;
+}
+
+.c-navbar__dropdown {
+	display: none;
+	position: absolute;
+	z-index: $navbar-z-index;
+	inset-block-start: 65px;
+	block-size: 200px;
+	background-color: $navbar-color-base;
+}
+
+.c-navbar__menu-item--toggle:hover .c-navbar__dropdown {
+	display: block;
+}
+
+.c-navbar__dropdown-list {
+	margin-block-start: $navbar-spacing-s;
+	padding: $navbar-spacing-default;
+	list-style-type: none;
+}
+
+.c-navbar__dropdown-item {
+	padding-block: $navbar-spacing-s;
+}
+
+.c-navbar__dropdown-link {
+	text-decoration: none;
+
+	&:hover {
+		color: $navbar-color-accent;
+	}
+}
+
+.c-navbar__search-button {
+	display: none;
+	border: 1px solid $navbar-color-default;
+	border-radius: $navbar-border-radius;
+	padding: 8px 10px;
+	background: none;
+
+	@include mq($from: desktop) {
+		display: block;
+	}
+}
+
+.c-navbar__search-icon {
+	font-size: $navbar-icon-size;
+}
+

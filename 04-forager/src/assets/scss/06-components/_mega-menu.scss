@@ -1,0 +1,101 @@
+@use "../01-tokens" as TOKENS;
+
+$mega-menu-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$mega-menu-color-primary: TOKENS.$GLOBAL-COLOR-PRIMARY !default;
+$mega-menu-color-secondary: TOKENS.$GLOBAL-COLOR-TERTIARY !default;
+$mega-menu-color-base: TOKENS.$GLOBAL-COLOR-BASE !default;
+$mega-menu-color-accent: TOKENS.$GLOBAL-COLOR-ACCENT !default;
+$mega-menu-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$mega-menu-spacing-s: TOKENS.$GLOBAL-SPACING-S !default;
+$mega-menu-spacing-m: TOKENS.$GLOBAL-SPACING-S-M !default;
+$mega-menu-z-index: TOKENS.$GLOBAL-Z-INDEX-MEGA-MENU !default;
+
+
+
+$mega-menu-max-inline-size: 200px !default;
+$mega-menu-max-block-size: 500px !default;
+$mega-menu-image-inline-size: 80px !default;
+$mega-menu-image-block-size: 80px !default;
+$mega-menu-gap: 10px !default;
+
+
+.c-mega-menu {
+	position: absolute;
+	inset-block-start: 65px;
+	inset-inline-start: 0;
+	z-index: $mega-menu-z-index;
+	display: none;
+	inline-size: 100%;
+	background-color: $mega-menu-color-base;
+}
+
+.c-navbar__menu-item--trigger:hover .c-mega-menu {
+	display: flex;
+}
+
+.c-mega-menu__inner {
+	position: relative;
+	display: flex;
+	inline-size: 100%;
+	block-size: 100vh;
+	max-block-size: $mega-menu-max-block-size;
+	padding: $mega-menu-spacing-default;
+}
+
+.c-mega-menu__nav {
+	border-inline-end: 1px solid $mega-menu-color-default;
+	inline-size: 25%;
+	padding: 18px 48px 18px 24px;
+}
+
+.c-mega-menu__list {
+	padding: 0;
+	list-style-type: none;
+	inline-size: 100%;
+}
+
+.c-mega-menu__item {
+	border-bottom: 1px solid $mega-menu-color-accent;
+	padding: $mega-menu-spacing-s;
+	cursor: pointer;
+}
+
+.c-mega-menu__link {
+	inline-size: 100%;
+	text-decoration: none;
+	color: $mega-menu-color-default;
+
+	&:hover {
+		color: $mega-menu-color-accent;
+	}
+}
+
+.c-mega-menu__cards {
+	display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+	gap: $mega-menu-gap;
+	inline-size: 75%;
+	padding: 18px 24px 18px 48px;
+}
+
+
+.c-mega-menu__card {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	inline-size: 100%;
+	max-inline-size: $mega-menu-max-inline-size;
+	padding: $mega-menu-spacing-s;
+	background-color: $mega-menu-color-secondary;
+
+	&:hover {
+		background-color: $mega-menu-color-primary;
+	}
+}
+
+.c-mega-menu__card-image {
+	inline-size: $mega-menu-image-inline-size;
+	block-size: $mega-menu-image-block-size;
+	object-fit: contain;
+}

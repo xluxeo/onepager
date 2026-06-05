@@ -1,0 +1,170 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$footer-color-base: TOKENS.$GLOBAL-COLOR-PRIMARY !default;
+$footer-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$footer-color-accent: TOKENS.$GLOBAL-COLOR-ACCENT !default;
+$footer-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$footer-spacing-xs: TOKENS.$GLOBAL-SPACING-XS !default;
+$footer-spacing-s: TOKENS.$GLOBAL-SPACING-S !default;
+$footer-spacing-m: TOKENS.$GLOBAL-SPACING-S-M!default;
+$footer-spacing-l: TOKENS.$GLOBAL-SPACING-L !default;
+$footer-font-size: TOKENS.$GLOBAL-FONT-SIZE-M !default;
+$footer-font-size-xs: TOKENS.$GLOBAL-FONT-SIZE-XS !default;
+$footer-font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-B !default;
+$footer-icon-size: TOKENS.$GLOBAL-FONT-SIZE-ICON-S !default;
+
+$footer-gap: 10px !default;
+$footer-gap-xl: 100px !default;
+$footer-border-radius: 50px !default;
+
+
+.c-footer {
+	padding: $footer-spacing-default;
+	background-color: $footer-color-base;
+
+	@include mq($from: desktop) {
+		padding-inline: $footer-spacing-l;
+	}
+}
+
+.c-footer__wrapper {
+	display: grid;
+
+	@include mq($from: desktop) {
+		display: flex;
+		justify-content: space-between;
+	}
+}
+
+.c-footer__column {
+	display: grid;
+	margin-block: $footer-spacing-default;
+
+	@include mq($from: desktop) {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		inline-size: 50%;
+	}
+}
+
+.c-footer__column-title {
+	font-size: $footer-font-size;
+	font-weight: $footer-font-weight;
+}
+
+.c-footer__input {
+	margin-block-end: $footer-spacing-s;
+	border: none;
+	border-block-end: 1px solid $footer-color-default;
+	inline-size: 100%;
+	padding: $footer-spacing-s;
+	background: none;
+	font-size: $footer-font-size-xs;
+	color: $footer-color-default;
+
+	@include mq($from: desktop) {
+		inline-size: 50%;
+	}
+}
+
+.c-footer__form {
+	display: grid;
+}
+
+.c-footer__cta {
+	display: flex;
+	align-items: center;
+	border-bottom: 1px solid $footer-color-default;
+
+	@include mq($from: desktop) {
+		flex-direction: column;
+		justify-content: space-evenly;
+		align-items: flex-end;
+		border: none;
+	}
+}
+
+.c-footer__cta-text {
+	font-size: $footer-font-size-xs;
+	display: grid;
+}
+
+.c-footer__cta-link {
+	text-decoration: none;
+	color: $footer-color-default;
+}
+
+.c-footer__social-list {
+	display: flex;
+	gap: $footer-gap;
+	padding: 0;
+	list-style-type: none;
+}
+
+.c-footer__social-item {
+	align-items: center;
+	border: 1px solid $footer-color-default;
+	padding: 4px 8px;
+	border-radius: $footer-border-radius;
+}
+
+.c-footer__social-link {
+	inline-size: fit-content;
+	text-decoration: none;
+	color: $footer-color-default;
+}
+
+.c-footer__social-icon {
+	font-size: $footer-icon-size;
+}
+
+.c-footer__accordion {
+	margin-block-start: $footer-spacing-m;
+
+	@include mq($from: desktop) {
+		display: none;
+	}
+}
+
+.c-footer__accordion-title {
+	border-bottom: 1px solid $footer-color-accent;
+	padding: $footer-spacing-s;
+	font-size: $footer-font-size-xs;
+}
+
+.c-footer__accordion-list {
+	list-style-type: none;
+	padding: 0;
+}
+
+.c-footer__accordion-item {
+	padding-block: $footer-spacing-s;
+	font-size: $footer-font-size-xs;
+}
+
+.c-footer__nav {
+	display: none;
+
+	@include mq($from: desktop) {
+		display: flex;
+		gap: $footer-gap-xl;
+		padding-block-start: $footer-spacing-default;
+		border-block-start: 1px solid $footer-color-default;
+	}
+}
+
+.c-footer__nav-title {
+	font-size: $footer-font-size-xs;
+}
+
+.c-footer__nav-list {
+	padding: 0;
+	list-style-type: none;
+}
+
+.c-footer__nav-item {
+	padding-block: $footer-spacing-xs;
+	font-size: 20px;
+}

@@ -1,0 +1,69 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+$hero-color-default: TOKENS.$GLOBAL-COLOR-DEFAULT !default;
+$hero-color-base: TOKENS.$GLOBAL-COLOR-BASE !default;
+$hero-spacing-default: TOKENS.$GLOBAL-SPACING-DEFAULT !default;
+$hero-spacing-m: TOKENS.$GLOBAL-SPACING-S-M !default;
+$hero-font-size-default: TOKENS.$GLOBAL-FONT-SIZE-DEFAULT !default;
+$hero-font-size-m: TOKENS.$GLOBAL-FONT-SIZE-M !default;
+$hero-font-size-xl: TOKENS.$GLOBAL-FONT-SIZE-XL !default;
+$hero-font-weight-bold: TOKENS.$GLOBAL-FONT-WEIGHT-B !default;
+$hero-font-weight-medium: TOKENS.$GLOBAL-FONT-WEIGHT-M !default;
+
+$hero-gap: 10px !default;
+$hero-inline-size: 100vw !default;
+$hero-block-size: 100vh !default;
+
+
+.c-hero {
+	position: relative;
+	inline-size: $hero-inline-size;
+	block-size: $hero-block-size;
+}
+
+.c-hero__image {
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	inline-size: 100%;
+	block-size: $hero-block-size;
+	object-fit: cover;
+	background-position: center;
+}
+
+.c-hero__wrapper {
+	position: absolute;
+	inset-block-start: 100px;
+	inset-inline-start: 0;
+	display: grid;
+	justify-content: space-between;
+	inline-size: $hero-inline-size;
+	block-size: 80%;
+	padding: $hero-spacing-default;
+
+	@include mq($from: desktop) {
+		align-items: center;
+	}
+}
+
+.c-hero__content {
+	display: grid;
+}
+
+.c-hero__headline {
+	margin: 0;
+	font-size: $hero-font-size-xl;
+}
+
+.c-hero__text {
+	font-size: $hero-font-size-default;
+	font-weight: $hero-font-weight-medium;
+}
+
+.c-hero__button-group {
+	display: flex;
+	gap: $hero-gap;
+}
+
+

@@ -1,0 +1,32 @@
+@use "../01-tokens" as TOKENS;
+@use "sass-mq/mq" as *;
+
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	inline-size: 100%;
+	background-color: TOKENS.$GLOBAL-COLOR-BASE;
+	font-size: TOKENS.$GLOBAL-FONT-SIZE-DEFAULT;
+	font-family: TOKENS.$GLOBAL-FONT-FAMILY;
+	font-weight: TOKENS.$GLOBAL-FONT-WEIGHT-DEFAULT;
+	color: TOKENS.$GLOBAL-COLOR-DEFAULT;
+	overflow-x: hidden;
+}
+
+header {
+	position: fixed;
+	z-index: TOKENS.$GLOBAL-Z-INDEX-HEADER;
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	border-block-end: 1px solid TOKENS.$GLOBAL-COLOR-DEFAULT;
+	inline-size: 100%;
+	background-color: transparent;
+
+	&:hover {
+		background-color: TOKENS.$GLOBAL-COLOR-BASE;
+	}
+}

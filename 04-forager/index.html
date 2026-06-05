@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Caveat:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <title>Onepager Forager</title>
+</head>
+<body>
+  <header>
+    <nav class="c-navbar">
+      <div class="c-navbar__logo">
+        <a class="c-navbar__logo-link" href="#">
+          <img class="c-navbar__logo-image" src="/src/assets/images/logo.png" alt="logo">
+        </a>
+      </div>
+      <div class="c-navbar__menu">
+        <ul class="c-navbar__menu-list">
+          <li class="c-navbar__menu-item c-navbar__menu-item--trigger">
+            <a class="c-navbar__menu-link">
+              Our foods
+              <i class="ri-arrow-drop-down-line"></i>
+            </a>
+            <div class="c-mega-menu">
+              <div class="c-mega-menu__inner">
+                <div class="c-mega-menu__nav">
+                  <ul class="c-mega-menu__list">
+                    <li class="c-mega-menu__item">
+                      <a class="c-mega-menu__link" href="#">Our story</a>
+                    </li>
+                    <li class="c-mega-menu__item">
+                      <a class="c-mega-menu__link" href="#">Our craft</a>
+                    </li>
+                    <li class="c-mega-menu__item">
+                      <a class="c-mega-menu__link" href="#">Our impact</a>
+                    </li>
+                    <li class="c-mega-menu__item">
+                      <a class="c-mega-menu__link" href="#">The Forager blog</a>
+                    </li>
+                    <li class="c-mega-menu__item">
+                      <a class="c-mega-menu__link" href="#">Explore our recipes</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="c-mega-menu__cards">
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Cashewmilk <br> Yogurt
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/cashewmilk.png" alt="Cashewmilk">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Greek <br> Style <br> Yogurt
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/greek-yogurt.png" alt="greek yogurt">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Kids <br> Yogurt
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/cashewmilk.png" alt="Cashewmilk">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Milks & <br> Creamers
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/cinnamon-vanilla.png" alt="Cashewmilk">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Sour <br> Cream
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/cashewmilk.png" alt="Cashewmilk">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Protein <br> Shakes
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/protein-drink.webp" alt="protein drink">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Drinkable <br> Yogurt
+                    </span>
+                    <img class="c-mega-menu__card-image" src="/src/assets/images/protein-drink.webp" alt="protein drink">
+                  </div>
+                  <div class="c-mega-menu__card">
+                    <span class="c-mega-menu__card-title">
+                      Explore all <br> products
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="c-navbar__menu-item  c-navbar__menu-item--toggle">
+            <a class="c-navbar__menu-link">
+              Learn
+              <i class="ri-arrow-drop-down-line"></i>
+            </a>
+            <div class="c-navbar__dropdown">
+              <div class="c-navbar__dropdown__content">
+                <ul class="c-navbar__dropdown-list">
+                  <li class="c-navbar__dropdown-item">
+                    <a class="c-navbar__dropdown-link">Our story</a>
+                  </li>
+                  <li class="c-navbar__dropdown-item">
+                    <a class="c-navbar__dropdown-link">Our craft</a>
+                  </li>
+                  <li class="c-navbar__dropdown-item">
+                    <a class="c-navbar__dropdown-link">Our impact</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="c-navbar__menu-item">Recipes</li>
+        </ul>
+      </div>
+      <button class="c-navbar__search-button">
+        <i class="ri-search-line c-navbar__search-icon"></i>
+      </button>
+      <button class="c-button c-button--primary">Find Us</button>
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="c-navbar__menu-icon">
+        <i class="ri-menu-line"></i>
+      </label>
+      <div class="c-off-canvas">
+        <label for="menu-toggle" class="c-off-canvas__button">
+          <i class="ri-close-line c-off-canvas__icon"></i>
+        </label>
+        <div class="c-off-canvas__wrapper">
+          <div class="c-off-canvas__column">
+            <div class="c-off-canvas__cards">
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Cashewmilk <br> Yogurt
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/cashewmilk.png" alt="Cashewmilk">
+              </div>
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Greek <br> Style <br> Yogurt
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/greek-yogurt.png" alt="greek yogurt">
+              </div>
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Kids <br> Yogurt
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/cashewmilk.png" alt="Cashewmilk">
+              </div>
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Milks & <br> Creamers
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/cinnamon-vanilla.png" alt="Cashewmilk">
+              </div>
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Sour <br> Cream
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/cashewmilk.png" alt="Cashewmilk">
+              </div>
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Protein <br> Shakes
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/protein-drink.webp" alt="protein drink">
+              </div>
+              <div class="c-off-canvas__card">
+                <span class="c-off-canvas__card-title">
+                  Drinkable <br> Yogurt
+                </span>
+                <img class="c-off-canvas__card-image" src="/src/assets/images/protein-drink.webp" alt="protein drink">
+              </div>
+              <div class="c-off-canvas__card c-off-canvas__card--explore">
+                <span class="c-off-canvas__card-title">
+                  Explore all <br> products
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="c-off-canvas__column">
+            <ul class="c-off-canvas__list">
+              <li class="c-off-canvas__item">
+                <a class="c-off-canvas__link" href="#">Our story</a>
+              </li>
+              <li class="c-off-canvas__item">
+                <a class="c-off-canvas__link" href="#">Our craft</a>
+              </li>
+              <li class="c-off-canvas__item">
+                <a class="c-off-canvas__link" href="#">Our impact</a>
+              </li>
+              <li class="c-off-canvas__item">
+                <a class="c-off-canvas__link" href="#">The Forager blog</a>
+              </li>
+              <li class="c-off-canvas__item">
+                <a class="c-off-canvas__link" href="#">Explore our recipes</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <div class="c-hero">
+        <img class="c-hero__image" src="/src/assets/images/hero.webp" alt="hero-image">
+        <div class="c-hero__wrapper">
+          <div class="c-hero__content">
+            <h1 class="c-hero__headline">Dairy <br> different</h1>
+            <span class="c-hero__text">Reinventing dairy with <br> plants, not cows</span>
+          </div>
+          <div class="c-hero__button-group">
+            <button class="c-button">Our foods</button>
+            <button class="c-button">Find us</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-card">
+        <div class="c-card__content">
+          <span class="c-card__title">There`s a better way</span>
+          <h2 class="c-card__headline">Our food philosophy is simple</h2>
+          <p class="c-text__text">
+            Our mission is to make food make sense by making amazing dairy-free yogurt,
+            milk and creamers that are good for you,
+            our planet and our future.
+          </p>
+          <button class="c-button">Our story</button>
+        </div>
+        <img class="c-card__image" src="/src/assets/images/creamer.webp" alt="creamer">
+      </div>
+    </section>
+    <section>
+      <div class="c-product-list">
+        <h2 class="c-product-list__headline">Explore our foods</h2>
+        <div class="c-product-list__wrapper">
+          <a class="c-product-list__card" href="#">
+            <h3 class="c-product-list__card-title">Greek Style Yogurt</h3>
+            <img class="c-product-list__card-image" src="/src/assets/images/greek-yogurt.png" alt="greek yogurt">
+          </a>
+          <a class="c-product-list__card" href="#">
+            <h3 class="c-product-list__card-title">Cashew & Coconut Yogurt</h3>
+            <img class="c-product-list__card-image" src="/src/assets/images/vanilla-yogurt.png" alt="cashew yogurt">
+          </a>
+          <a class="c-product-list__card" href="#">
+            <h3 class="c-product-list__card-title">Milk & Creamers</h3>
+            <img class="c-product-list__card-image" src="/src/assets/images/cinnamon-vanilla.png" alt="creamer product">
+          </a>
+          <a class="c-product-list__card" href="#">
+            <h3 class="c-product-list__card-title">Kids Yogurt</h3>
+            <img class="c-product-list__card-image" src="/src/assets/images/cashewmilk.png" alt="cashewmilk yogurt">
+          </a>
+          <a class="c-product-list__card" href="#">
+            <h3 class="c-product-list__card-title">Sour Cream</h3>
+            <img class="c-product-list__card-image" src="/src/assets/images/sour-cream.webp" alt="sour cream">
+          </a>
+          <a class="c-product-list__card" href="#">
+            <h3 class="c-product-list__card-title">Dairy Free Protein <br> Drinks</h3>
+            <img class="c-product-list__card-image" src="/src/assets/images/protein-drink.webp" alt="protein drinks">
+          </a>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-text-block">
+        <div class="c-text-block__card">
+          <div class="c-text-block__card-content">
+            <span class="c-text-block__card-title">Where to Buy</span>
+            <p class="c-text-block__card-text">
+              Ready to dairy different? Use our store locator to discover organio,
+              dairy-free Forager Project products in your area.
+            </p>
+          </div>
+          <button class="c-button">
+            Find a store
+          </button>
+        </div>
+        <div class="c-text-block__wrapper">
+          <div class="c-text-block__content">
+            <h2 class="c-text-block__headline">What we <br> stand for</h2>
+            <p class="c-text-block__text">
+              We challenge dairy norms-
+              because better food, and better business,
+              should move the world forward.
+              Dairy from plants does.
+            </p>
+          </div>
+          <div class="c-text-block__feature-list">
+            <ul class="c-text-block__list">
+              <li class="c-text-block__item">Organic</li>
+              <li class="c-text-block__item">Vegan</li>
+              <li class="c-text-block__item">Soy free</li>
+            </ul>
+            <ul class="c-text-block__list">
+              <li class="c-text-block__item">Dairy free</li>
+              <li class="c-text-block__item">Gluten-free</li>
+              <li class="c-text-block__item">BPA free</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-highlight">
+        <div class="c-highlight__wrapper">
+          <img class="c-highlight__image u-mb-end-r" src="/src/assets/images/product%20overview.jpg" alt="Product overview">
+          <div class="c-highlight__card">
+            <span class="c-highlight__card-title">Simple <br> ingredients</span>
+            <p class="c-highlight__card-text">
+              It starts with the cashew -
+              naturally creamy, resource -
+              smart, and lower in saturate fat.
+              Exactly what dairy needs now.
+            </p>
+            <button class="c-button">Enjoy simple</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-highlight">
+        <div class="c-highlight__wrapper">
+          <img class="c-highlight__image" src="/src/assets/images/garden.webp" alt="Picture of a garden">
+          <div class="c-highlight__card">
+            <span class="c-highlight__card-title">Always organic</span>
+            <ul class="c-highlight__card-list">
+              <li class="c-highlight__card-item">
+                Protects natural resources
+              </li>
+              <li class="c-highlight__card-item">
+                Builds soil health
+              </li>
+              <li class="c-highlight__card-item">
+                Supports biodiversity
+              </li>
+            </ul>
+            <button class="c-button">Dig in</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-highlight">
+        <div class="c-highlight__wrapper">
+          <img class="c-highlight__image" src="/src/assets/images/more-plants.webp" alt="more plants">
+          <div class="c-highlight__card">
+            <span class="c-highlight__card-title">Plants not cows</span>
+            <p class="c-highlight__card-text">
+              With cashews, coconuts, and curiosity, we are foraging a new
+              path for dairy, free from cows.
+            </p>
+            <button class="c-button">Discover dairy different</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-highlight">
+        <div class="c-highlight__wrapper">
+          <img class="c-highlight__image" src="/src/assets/images/mountain.webp" alt="mountain">
+          <div class="c-highlight__card c-highlight-section__card--overlay">
+            <span class="c-highlight__card-title">One small step</span>
+            <p class="c-highlight__card-text">
+              From people to packaging, each step we take moves us forward to living planet
+              healthy, and with you by our side, there is no limit to the
+              difference we can make.
+            </p>
+            <button class="c-button">Forage ahead</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="c-card">
+        <div class="c-card__content">
+          <span class="c-card__title">The Forager blog</span>
+          <h2 class="c-card__headline">
+            This is where we share what we are learning
+          </h2>
+          <button class="c-button">Our blog</button>
+        </div>
+        <img class="c-card__image" src="/src/assets/images/plant.webp" alt="plant">
+      </div>
+    </section>
+    <section>
+      <div class="c-highlight">
+        <div class="c-highlight__wrapper">
+          <img class="c-highlight__image" src="/src/assets/images/people.webp" alt="people">
+          <div class="c-highlight__card c-highlight-section__card--overlay">
+            <div class="c-highlight__card-content">
+              <p class="c-highlight__card-text">
+                Ready to keep exploring?
+              </p>
+              <span class="c-highlight__card-title">Discover <br> our impact</span>
+            </div>
+            <button class="c-button c-button--quaternary">Our impact</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="c-footer">
+    <div class="c-footer__wrapper">
+      <div class="c-footer__column">
+        <div class="c-footer__column-content">
+          <span class="c-footer__column-title">Come forage with us</span>
+          <p class="c-footer__column-text">
+            Sign up for recipes, product drops, and a free recipe booklet -
+            you next step toward dairy different.
+          </p>
+        </div>
+        <form class="c-footer__form">
+          <label class="c-footer__label" for="email"></label>
+          <input class="c-footer__input" type="email" id="email" placeholder="Email address">
+          <button class="c-button c-button--tertiary">Subscribe</button>
+        </form>
+      </div>
+      <div class="c-footer__cta">
+        <div class="c-footer__cta-text">
+          <span>Join the community:</span>
+          <a class="c-footer__cta-link" href="#">@foragerproject</a>
+        </div>
+        <div class="c-footer__social">
+          <ul class="c-footer__social-list">
+            <li class="c-footer__social-item">
+              <a class="c-footer__social-link" href="#"><i class="ri-facebook-fill c-footer__social-icon"></i></a>
+            </li>
+            <li class="c-footer__social-item">
+              <a class="c-footer__social-link" href="#"><i class="ri-instagram-line c-footer__social-icon"></i></a>
+            </li>
+            <li class="c-footer__social-item">
+              <a class="c-footer__social-link" href="#"><i class="ri-tumblr-fill c-footer__social-icon"></i></a>
+            </li>
+          </ul>
+        </div>
+        <button class="c-button c-button--secondary">Where to buy</button>
+      </div>
+    </div>
+    <div class="c-footer__accordion">
+      <details class="c-footer__accordion-content">
+        <summary class="c-footer__accordion-title">Our foods</summary>
+        <ul class="c-footer__accordion-list">
+          <li class="c-footer__accordion-item">Cashewmilk Yogurt</li>
+          <li class="c-footer__accordion-item">Greek Style Yogurt</li>
+          <li class="c-footer__accordion-item">Drinkable Yogurt</li>
+          <li class="c-footer__accordion-item">Kids Yogurt</li>
+          <li class="c-footer__accordion-item">Milk & Creamers</li>
+          <li class="c-footer__accordion-item">Sour Cream</li>
+          <li class="c-footer__accordion-item">Protein Shakes</li>
+        </ul>
+      </details>
+      <details>
+        <summary class="c-footer__accordion-title">Learn</summary>
+        <ul class="c-footer__accordion-list">
+          <li class="c-footer__accordion-item">Our story</li>
+          <li class="c-footer__accordion-item">Our craft</li>
+          <li class="c-footer__accordion-item">Our impact</li>
+          <li class="c-footer__accordion-item">Blog</li>
+          <li class="c-footer__accordion-item">Recipes</li>
+          <li class="c-footer__accordion-item">RD program</li>
+          <li class="c-footer__accordion-item">FAQ</li>
+        </ul>
+      </details>
+      <details>
+        <summary class="c-footer__accordion-title">Support</summary>
+        <ul class="c-footer__accordion-list">
+          <li class="c-footer__accordion-item">Contact</li>
+          <li class="c-footer__accordion-item">Press & media</li>
+          <li class="c-footer__accordion-item">Terms & conditions</li>
+          <li class="c-footer__accordion-item">Privacy policy</li>
+        </ul>
+      </details>
+    </div>
+    <div class="c-footer__nav">
+      <div>
+        <span class="c-footer__nav-title">Our foods</span>
+        <ul class="c-footer__nav-list">
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Cashewmilk Yogurt</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Greek Style Yogurt</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Drinkable Yogurt</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Kids Yogurt</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Milk & Creamers</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Sour Cream</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Protein Shakes</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <span class="c-footer__nav-title">Learn</span>
+        <ul class="c-footer__nav-list">
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Our story</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Our craft</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Our impact</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Blog</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Recipes</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">RD program</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">FAQ</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <span class="c-footer__nav-title">Support</span>
+        <ul class="c-footer__nav-list">
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Contact</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Press & media</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Terms & conditions</a>
+          </li>
+          <li class="c-footer__nav-item">
+            <a class="c-footer__nav-link">Privacy policy</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
