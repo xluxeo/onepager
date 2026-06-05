@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML und CSS</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">LOGO</div>
+        <div class="navbar">
+            <nav>
+                <ul>
+                    <li><a href="#startseite">Startseite</a></li>
+                    <li><a href="#about-us">Über uns</a></li>
+                    <li><a href="#buchen">Buchen</a></li>
+                    <li> <a href="#preise">Preise</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="startseite">
+            <div class="container-1">
+                <h1>Willkomen bei Lucky Dog Hostel</h1>
+                <q>Hunde haben alle guten Eigenschaften des Menschen, ohne gleichzeitig ihre Fehler zu besitzen.</q>
+            </div>
+        </section>
+        <section id="about-us">
+            <div class="container-2">
+                <h2>Über uns</h2>
+                <p>Lorem ipsum dolor sit amet, <span>consetetur sadipscing elitr</span>,
+                    sed diam nonumy <em>eirmod tempor invidunt</em> ut labore et dolore magna aliquyam erat, sed diam
+                    voluptua.
+                    <q>At vero eos et accusam et justo duo dolores et ea rebum.</q> At vero eos et accusam et justo duo
+                    dolores
+                    et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+                    Lorem
+                    ipsum
+                    dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et
+                    dolore
+                    magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+                    Stet
+                    clita
+                    kasd gubergren,
+                    no sea takimata sanctus est Lorem ipsum dolor sit amet.
+                </p> <br>
+            </div>
+            <div class="picture">
+                <figure>
+                    <img src="hund.jpg" alt="ein glücklicher Hund am Strand">
+                    <figcaption>Ein glücklicher Hund am Strand</figcaption>
+                </figure>
+            </div>
+        </section>
+        <div class="container-3">
+            <blockquote>Die Welt ist weit. Und weit bist du.
+                Wo enden Weg und Reise?
+                Ich hör dem großen Regen zu –
+                Mein kleiner Hund bellt leise.
+
+                Ich find dich nicht. Ich find mich nicht.
+                Mit dir ging ich verloren.
+                Mein Hund blickt trüb, und mein Gesicht
+                Preß ich an seine Ohren. <cite>„Mein kleiner weißer Hund und ich“</cite> von Silja Walters</blockquote>
+            <div class="w3schools">
+                <a href="https://www.w3schools.com" title="w3schools">W3Schools</a>
+            </div>
+        </div>
+        <section id="buchen">
+            <form>
+                <fieldset class="my-form">
+                    <legend>Jetzt Buchen</legend>
+                    <div class="info-angaben">
+                        <div class="info-besitzer">
+                            <h3>Angaben zum Besitzer</h3>
+                            <label for="besitzer">Name:</label>
+                            <input type="text" id="besitzer" name="besitzername" placeholder="Name des Besitzers">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="Email-Adresse">
+                        </div>
+                        <div class="info-hund">
+                            <h3>Angaben zum Hund</h3>
+                            <label for="hundename">Name:</label>
+                            <input type="text" id="hundename" name="hundename" placeholder="Name des Hundes">
+
+                            <label for="alter">Alter:</label>
+                            <input type="number" id="alter" name="hundealter" min="2" max="14" placeholder="2"> <br>
+
+                            <div class="form-group">
+                                <div>
+                                    <label for="boy">Rüde</label>
+                                    <input type="checkbox" id="boy" name="rüde" required>
+                                </div>
+                                <div>
+                                    <label for="girl">Hündin</label>
+                                    <input type="checkbox" id="girl" name="hündin" required> <br>
+                                </div>
+                            </div>
+                            <label for="größe">Größe:</label>
+                            <select id="größe" name="größe">
+                                <option value="">Größe des Hundes</option>
+                                <option value="klein">Klein bis 15kg</option>
+                                <option value="mittel">Mittel bis 25kg</option>
+                                <option value="groß">Groß &gt;25kg</option>
+                            </select>
+                            <h5>Verträglich mit anderen Hunden?</h5>
+
+                            <div class="form-group">
+                                <div>
+                                    <label for="ja">Ja</label>
+                                    <input type="radio" id="ja" name="radio">
+                                </div>
+                                <div>
+                                    <label for="nein">Nein</label>
+                                    <input type="radio" id="nein" name="radio">
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="info-buchung">
+                        <label for="days">Anzahl der Tage:</label>
+                        <input type="number" id="days" name="tage" min="1" max="14">
+
+                        <label for="date">Datum</label>
+                        <input type="date" id="date" name="date">
+
+                        <textarea id="nachricht" name="nachricht" rows="5" cols="25" placeholder="Nachricht"></textarea>
+                    </div>
+                    <div class="btn">
+                        <button type="submit" value="Bestätigen">Bestätigen</button>
+                        <button type="reset" value="Abbrechen">Abbrechen</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+        <section id="preise">
+            <div class="unsere-preise">
+                <h3>Unsere Preise</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Größe des Hundes</th>
+                            <th>Anzahl der Tage</th>
+                            <th>Preise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Klein bis 15kg</td>
+                            <td>1 Tag </td>
+                            <td>15&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Mittel bis 25kg</td>
+                            <td>1 Tag</td>
+                            <td>20&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Groß &gt;25kg</td>
+                            <td>1 Tag</td>
+                            <td>25&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Klein bis 15kg</td>
+                            <td>7 Tage</td>
+                            <td>105&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Mittel bis 25kg</td>
+                            <td>7 Tage</td>
+                            <td>140&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Groß &gt;25kg</td>
+                            <td>7 Tage</td>
+                            <td>175&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Klein bis 15kg</td>
+                            <td>14 Tage</td>
+                            <td>210&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Mittel bis 25kg</td>
+                            <td>14 Tage</td>
+                            <td>280&euro;</td>
+                        </tr>
+                        <tr>
+                            <td>Groß &gt;25kg</td>
+                            <td>14 Tage</td>
+                            <td>350&euro;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <address>
+            Max Mustermann
+            Musterstraße 9
+            98765 Musterstadt
+        </address>
+        <nav>
+            <ul>
+                <li>Kontakt</li>
+                <li>Impressum</li>
+                <li>Datenschutz</li>
+
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
