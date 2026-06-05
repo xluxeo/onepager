@@ -41,7 +41,7 @@ npm run preview
 
 ## Live Demo
 
-Live Demo: 
+Live Demo: https://onepager-forager.vercel.app/
 
 
 
